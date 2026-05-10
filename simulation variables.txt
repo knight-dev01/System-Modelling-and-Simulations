@@ -1,0 +1,49 @@
+Computer virus propagation in a computer network simulation
+
+s(t) => Susceptible computers
+I(t) => Infected computers
+Q(t) => Quarantined computers
+R(t) => Recovered computers
+
+ds/dt = -βSI
+dI/dt = βSI - αI - δI
+dQ/dt = δI - γQ
+dR/dt = αI + γQ
+
+β = rate of infection (0.002)
+α = rate of recovery (0.1)
+δ = rate of quarantine (0.05)
+γ = rate of restoration (0.07)
+(Baseline parameters)
+
+s(0) = 900, I(0) = 100, Q(0) = 0, R(0) = 0
+
+How do we simulate this model?
+1. Vary infection rate, the quarantine rate, and the recovery rate
+
+Examination evaluation
+1. Examine your peak times
+2. How long does it take (time) to eliminate your infections when beta is high or low
+
+
+Cloud server load balancing model
+u = users sending requests
+q = queue of request
+s = active servers
+c = completed requests
+
+model
+du/dt = a - bU
+dq/dt = lambdaU - musq
+ds/dt = etaq - thetas
+dc/dt = musq
+
+a = user arrival rate (0.01)
+b = user leaving rate (0.05)
+lambda = request arrival rate (0.02)
+mu = service rate (0.02)
+eta =  server activation rate (0.01)
+theta = server shutdown rate (0.01)
+
+initial conditions
+u(0) = 100, q(0) = 0, s(0) = 10, c(0) = 0

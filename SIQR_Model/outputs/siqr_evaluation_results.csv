@@ -1,0 +1,6 @@
+Scenario,Peak Time,Max Infected,Elimination Time,Final Recovered
+Baseline,2.5,737.43,62.78,1000.0
+The Epidemic,0.25,993.86,307.15,1000.0
+Rapid Response,0.75,872.56,37.27,1000.0
+Stealth Worm,4.0,979.88,N/A,945.95
+Ideal Defense,4.0,275.57,32.77,906.72
